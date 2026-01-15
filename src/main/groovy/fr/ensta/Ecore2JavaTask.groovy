@@ -1,11 +1,17 @@
 package fr.ensta
 
 import org.gradle.api.DefaultTask
+import org.gradle.api.tasks.InputFile
+import org.gradle.api.tasks.OutputDirectory
 import org.gradle.api.tasks.TaskAction
 
 class Ecore2JavaTask extends DefaultTask {
-    String description 	= 'Generate Java source code from ECORE model.'
+    String description = 'Generate Java source code from ECORE model.'
+    
+    @InputFile
     File genModelPath
+    
+    @OutputDirectory
     File outputDir
 
     @TaskAction

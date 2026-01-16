@@ -57,8 +57,9 @@ tasks.withType(GroovyCompile).configureEach {
 
 publishing {
     repositories {
+        mavenLocal()
         maven {
-            url = "file:///Users/ciprian/Playfield/maven_repository"
+            url = "${OBP2PublishMavenRepository}"
         }
     }
 }
